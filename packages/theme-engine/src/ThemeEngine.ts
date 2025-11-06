@@ -4,7 +4,7 @@
  * @see {Architectural Directive} Implement a Pluggable, Themeable, and Abstracted UI Framework
  */
 
-import { ThemeDefinition, ThemeValidationError } from './types';
+import { ThemeDefinition, ThemeValidationError } from '../types';
 import { validateThemeDefinition } from './validator';
 
 /**

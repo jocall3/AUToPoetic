@@ -1,0 +1,18 @@
+
+> devcore-monorepo-root@1.0.0 build /workspaces/AUToPoetic
+> pnpm --stream -r build
+
+Scope: 17 of 18 workspace projects
+packages/auth-client build$ tsc --declaration --outDir dist && vite build --config vite.lib.config.ts
+packages/theme-engine build$ tsc --declaration --outDir dist && vite build --config vite.lib.config.ts
+packages/theme-engine build: src/ThemeEngine.ts(7,55): error TS2307: Cannot find module './types' or its corresponding type declarations.
+packages/theme-engine build: src/ThemeEngine.ts(8,41): error TS2307: Cannot find module './validator' or its corresponding type declarations.
+packages/theme-engine build: src/hooks/useTheme.ts(9,30): error TS2307: Cannot find module '../context/ThemeContext' or its corresponding type declarations.
+packages/theme-engine build: src/hooks/useTheme.ts(10,39): error TS2307: Cannot find module '../types' or its corresponding type declarations.
+packages/theme-engine build: Failed
+/workspaces/AUToPoetic/packages/theme-engine:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @devcore/theme-engine@0.1.0 build: `tsc --declaration --outDir dist && vite build --config vite.lib.config.ts`
+Exit status 2
+packages/ui-core build$ tsup src/index.ts --format cjs,esm --dts --clean
+packages/auth-client build: src/AuthClient.ts(86,7): error TS2739: Type '(Anonymous class)' is missing the following properties from type 'StateStore': set, get, remove, getAllKeys
+ ELIFECYCLE  Command failed with exit code 2.
