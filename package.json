@@ -24,7 +24,7 @@
     "@apollo/client": "^3.10.4",
     "axe-core": "^4.9.1",
     "comlink": "^4.4.1",
-    "diff": "^5.2.0",
+    "diff": "^8.0.3",
     "firebase": "^10.12.2",
     "graphql": "^16.8.1",
     "idb": "^8.0.0",
